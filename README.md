@@ -1,4 +1,4 @@
-# pa
+# PrismAudio
 
 Minimal stereo audio visualizer for Linux written in pure Java (Swing + `Graphics2D`) with zero external libraries. Captures system audio directly from PulseAudio / `pipewire-pulse` via `parec` and reacts to loudness, transient sharpness, and stereo width in real time.
 
