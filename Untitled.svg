@@ -1,8 +1,8 @@
-<svg xmlns="http://w3.org" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <linearGradient id="prismGrad" x1="115" y1="120" x2="405" y2="330" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="48%" stop-color="#4f86f7"/>
+      <stop offset="48%" stop-color="#4f86f7"/>w
       <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
 
