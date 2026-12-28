@@ -34,23 +34,19 @@
     </filter>
   </defs>
 
-  <!-- Тёмный скруглённый квадрат без внешней серой подложки -->
   <rect x="0" y="0" width="512" height="512" rx="108" ry="108" fill="#0e1016"/>
 
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- Три расходящиеся волны справа -->
     <g filter="url(#glow)" stroke-width="6">
       <path d="M 186 268 C 245 256, 330 202, 398 202 C 428 202, 450 206, 468 214" stroke="url(#waveTop)"/>
       <path d="M 186 268 C 250 264, 315 254, 368 259 C 406 263, 434 278, 468 263" stroke="url(#waveMid)"/>
       <path d="M 186 268 C 248 282, 318 335, 382 335 C 418 335, 444 322, 468 308" stroke="url(#waveBot)"/>
     </g>
 
-    <!-- Треугольная призма -->
     <polygon points="122,124 402,226 196,420"
              stroke="url(#prismGrad)"
              stroke-width="13"/>
 
-    <!-- Входная волна слева -->
     <path d="M 44 268
              L 86 268
              C 96 268, 100 228, 111 228
@@ -61,3 +57,4 @@
           stroke-width="6.5"/>
   </g>
 </svg>
+
