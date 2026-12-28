@@ -1,41 +1,63 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="512" height="512" fill="#1E1E1E"/>
-<g clip-path="url(#clip0_0_1)">
-<path d="M404 0H108C48.3532 0 0 48.3532 0 108V404C0 463.647 48.3532 512 108 512H404C463.647 512 512 463.647 512 404V108C512 48.3532 463.647 0 404 0Z" fill="#0E1016"/>
-<path d="M44 268H92C104 268 108 228 118 228C128 228 132 308 142 308C152 308 156 244 166 244C174 244 178 268 188 268" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#D8F8FF"/>
-<path d="M119.966 123.617L402.201 227.981L176.268 419.215L119.966 123.617Z" stroke-width="9" stroke-linejoin="round" stroke="url(#paint0_linear_0_1)"/>
-<g filter="url(#filter0_f_0_1)">
-<path d="M188 268C252 252 316 206 382 202C418 200 444 212 468 222" stroke-width="6" stroke-linecap="round" stroke="url(#paint1_linear_0_1)"/>
-<path d="M188 268C258 268 320 250 382 268C422 280 446 274 468 264" stroke-width="6" stroke-linecap="round" stroke="url(#paint2_linear_0_1)"/>
-<path d="M188 268C252 284 316 330 382 334C418 336 444 324 468 314" stroke-width="6" stroke-linecap="round" stroke="url(#paint3_linear_0_1)"/>
-</g>
-</g>
-<defs>
-<filter id="filter0_f_0_1" x="180.999" y="194.78" width="294.002" height="146.44" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
-<feFlood flood-opacity="0" result="BackgroundImageFix"/>
-<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_0_1"/>
-</filter>
-<linearGradient id="paint0_linear_0_1" x1="17.4516" y1="213.008" x2="411.131" y2="257.106" gradientUnits="userSpaceOnUse">
-<stop stop-color="#38F2E6"/>
-<stop offset="0.52" stop-color="#6B8CFF"/>
-<stop offset="1" stop-color="#C06BFF"/>
-</linearGradient>
-<linearGradient id="paint1_linear_0_1" x1="40" y1="268" x2="472" y2="210" gradientUnits="userSpaceOnUse">
-<stop stop-color="#38F2E6" stop-opacity="0.25"/>
-<stop offset="0.42" stop-color="#38F2E6"/>
-<stop offset="1" stop-color="#22D3EE"/>
-</linearGradient>
-<linearGradient id="paint2_linear_0_1" x1="185" y1="268" x2="472" y2="268" gradientUnits="userSpaceOnUse">
-<stop stop-color="#7C83FF"/>
-<stop offset="1" stop-color="#C06BFF"/>
-</linearGradient>
-<linearGradient id="paint3_linear_0_1" x1="185" y1="268" x2="472" y2="328" gradientUnits="userSpaceOnUse">
-<stop stop-color="#C06BFF"/>
-<stop offset="1" stop-color="#F59E0B"/>
-</linearGradient>
-<clipPath id="clip0_0_1">
-<rect width="512" height="512" fill="white"/>
-</clipPath>
-</defs>
+<svg xmlns="http://w3.org" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="prismGrad" x1="115" y1="120" x2="405" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="48%" stop-color="#4f86f7"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <linearGradient id="waveTop" x1="185" y1="268" x2="470" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="30%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+
+    <linearGradient id="waveMid" x1="185" y1="268" x2="470" y2="268" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="55%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <linearGradient id="waveBot" x1="185" y1="268" x2="470" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="42%" stop-color="#f472b6"/>
+      <stop offset="78%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Тёмный скруглённый квадрат без внешней серой подложки -->
+  <rect x="0" y="0" width="512" height="512" rx="108" ry="108" fill="#0e1016"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Три расходящиеся волны справа -->
+    <g filter="url(#glow)" stroke-width="6">
+      <path d="M 186 268 C 245 256, 330 202, 398 202 C 428 202, 450 206, 468 214" stroke="url(#waveTop)"/>
+      <path d="M 186 268 C 250 264, 315 254, 368 259 C 406 263, 434 278, 468 263" stroke="url(#waveMid)"/>
+      <path d="M 186 268 C 248 282, 318 335, 382 335 C 418 335, 444 322, 468 308" stroke="url(#waveBot)"/>
+    </g>
+
+    <!-- Треугольная призма -->
+    <polygon points="122,124 402,226 196,420"
+             stroke="url(#prismGrad)"
+             stroke-width="13"/>
+
+    <!-- Входная волна слева -->
+    <path d="M 44 268
+             L 86 268
+             C 96 268, 100 228, 111 228
+             C 122 228, 128 307, 141 307
+             C 154 307, 159 246, 170 246
+             C 178 246, 180 268, 186 268"
+          stroke="#e0f7fa"
+          stroke-width="6.5"/>
+  </g>
 </svg>
